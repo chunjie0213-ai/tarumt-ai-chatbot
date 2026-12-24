@@ -2,7 +2,7 @@
 
 A desktop assistant that answers questions about TAR UMT facilities, places and student services. It runs offline: a small neural network picks the topic of a question, then the app replies with a prepared answer.
 
-An individual academic project. It is not an official TAR UMT service, and its answers may be out of date.
+An academic project by a team of three. Each of us trained a different algorithm; my neural network scored best, so the app uses it. It is not an official TAR UMT service, and its answers may be out of date.
 
 ## How it works
 
@@ -21,7 +21,7 @@ Five-fold cross-validation of the best settings, from [`cv_tuning_report.txt`](c
 |---:|---:|---:|---:|
 | 93.10% ± 0.59 | 93.03% ± 0.62 | 93.44% ± 0.59 | 93.10% ± 0.59 |
 
-This is measured on the project's own example questions (about 5,000 across 50 topics). Real questions worded differently can score lower. The network was also compared with SVM and Naive Bayes models:
+This is measured on the project's own example questions (about 5,000 across 50 topics). Real questions worded differently can score lower. The other two algorithms in the comparison were SVM and Naive Bayes:
 
 ![Model comparison](code/model%20graph/model_comparison_v2.png)
 
